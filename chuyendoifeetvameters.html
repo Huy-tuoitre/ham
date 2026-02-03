@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<input type="text" id="number">
+
+<select id="select">
+  <option value="feet">feet</option>
+  <option value="meter">meter</option>
+</select>
+<button onclick="kiemtra()">Kiểm tra</button>
+<p id="hienthi"></p>
+<script>
+  function tometer(feet) {
+    return 0.305 * feet;
+  }
+  function tofeet(meter) {
+    return 3.279 * meter;
+  }
+  function kiemtra() {
+    value = document.getElementById("select").value;
+    input = Number(document.getElementById("number").value);
+    let output
+    if (value === "feet") {
+      output = tometer(input);
+    } else {
+      output = tofeet(input);
+    }
+    document.getElementById("hienthi").innerHTML = output;
+  }
+</script>
+</body>
+</html>

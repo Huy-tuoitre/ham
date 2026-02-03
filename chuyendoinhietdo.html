@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h2>Temperature Converter</h2>
+<p>Type a value un the Fahrenheit field to convert the value</p>
+Fahrenheit<input type="number" id="NumBer" oninput="tinhnhietdo(this.value)">
+<p id="text"></p>
+<script>
+function tinhnhietdo(valnum) {
+    valnum = parseFloat(valnum);
+    document.getElementById("text").innerHTML = "Celcius: " + (valnum-32)/1.8;
+}
+
+
+</script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+
+    function checkprime(number){
+        for (let i = 2 ; i < number; i++){
+            if (number % i === 0) {
+                return false;
+            }
+        }
+        return true;
+    }
+  for (let j = 2 ; j <= 10000; j++){
+      if (checkprime(j) === true ) {
+          console.log(j);
+      }
+  }
+
+</script>
+</body>
+</html>
